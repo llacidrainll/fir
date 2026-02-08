@@ -1,0 +1,11 @@
+Restaurant: Simple Restaurant
+Customer: sdfsdf
+Contact: 123123
+
+Service Type: Pickup
+
+Items Ordered:
+Salad - $5.99
+Burger - $7.99
+
+Total Price: $13.98
